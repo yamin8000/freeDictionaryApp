@@ -1,0 +1,87 @@
+<!--
+  ~     freeDictionaryApp/freeDictionaryApp.app.main
+  ~     strings.xml Copyrighted by Yamin Siahmargooei at 2024/5/9
+  ~     strings.xml Last modified at 2024/3/23
+  ~     This file is part of freeDictionaryApp/freeDictionaryApp.app.main.
+  ~     Copyright (C) 2024  Yamin Siahmargooei
+  ~
+  ~     freeDictionaryApp/freeDictionaryApp.app.main is free software: you can redistribute it and/or modify
+  ~     it under the terms of the GNU General Public License as published by
+  ~     the Free Software Foundation, either version 3 of the License, or
+  ~     (at your option) any later version.
+  ~
+  ~     freeDictionaryApp/freeDictionaryApp.app.main is distributed in the hope that it will be useful,
+  ~     but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~     GNU General Public License for more details.
+  ~
+  ~     You should have received a copy of the GNU General Public License
+  ~     along with freeDictionaryApp.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+    <string name="app_name" translatable="false">freeDictionary</string>
+    <string name="search">Suchen</string>
+    <string name="search_hint">Suchbegriff eingeben</string>
+    <string name="favourites">Lieblingswörter</string>
+    <string name="search_history">Suchverlauf</string>
+    <string name="random_word">Zufälliges Wort</string>
+    <string name="general_net_error">Keine Verbindung zum Server. Die Daten stammen möglicherweise aus dem Cache.</string>
+    <string name="api_throttled">Der Server ist ausgelastet, versuche es erneut!</string>
+    <string name="definition_not_found">Keine Definition für dieses Wort gefunden.</string>
+    <string name="api_authorization_error">Authentifizierungsfehler</string>
+    <string name="text_copied">Text kopiert.</string>
+    <string name="license_header">Dies ist eine freie Anwendung unter der GNU-Lizenz, mehr dazu:</string>
+    <string name="gplv3_image_description">Logo der GPLv3-Lizenz</string>
+    <string name="about_app">freeDictionaryApp, ein Englisch-Englisch-Wörterbuch, basierend auf:</string>
+    <string name="github_source" translatable="false">https://github.com/yamin8000/freeDictionaryApp</string>
+    <string name="license_link" translatable="false">https://raw.githubusercontent.com/yamin8000/freeDictionaryApp/master/LICENSE</string>
+    <string name="free_dictionary_link" translatable="false">https://dictionaryapi.dev/</string>
+    <string name="added_to_favourites">Zu den Favoriten hinzugefügt</string>
+    <string name="clear">Leeren</string>
+    <string name="untracked_error">Unerwarteter Fehler!</string>
+    <string name="no_search_term_entered">Nichts eingegeben.</string>
+    <string name="share">Teilen</string>
+    <string name="this_text_generated_using_owl">Dieser Text wurde mit freeDictionaryApp erzeugt</string>
+    <string name="clear_all">Alle leeren</string>
+    <string name="settings">Einstellungen</string>
+    <string name="theme">Design</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_oled">OLED/Dunkler</string>
+    <string name="theme_system_darker">System OLED/Dunkler</string>
+    <string name="dynamic_theme_notice">Ab Android 12 basieren die Farben des App-Designs auf deinem Startbildschirm-Hintergrund</string>
+    <string name="tts_language">Sprache der Sprachausgabe</string>
+    <string name="about">Über</string>
+    <string name="version_name">Installierte Version %s</string>
+    <string name="example">Beispiel</string>
+    <string name="definition">Definition</string>
+    <string name="type">Art</string>
+    <string name="this_text_extracted_from_free_dictionary" translatable="false">This text is extracted from the Free Dictionary API</string>
+    <string name="general">Allgemein</string>
+    <string name="vibrate_on_scroll">Beim Scrollen vibrieren</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="delete">Löschen</string>
+    <string name="increase_volume_notice">Erhöhe die Lautstärke</string>
+    <string name="antonym">Antonym</string>
+    <string name="synonym">Synonym</string>
+    <string name="start_blank_search">Leere Suche beim Start</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="back">Zurück</string>
+    <string name="remove_all_prompt">Möchtest du alles entfernen?</string>
+    <string name="cancelled">Abgebrochen</string>
+    <string name="close">Schließen</string>
+    <string name="more_in_app">Mehr in der App …</string>
+    <string name="latest_version">Neueste Version: %1$s</string>
+    <string name="contributions_graph">Beitragsdiagramm</string>
+    <string name="dictionary_source">Wörterbuchquelle</string>
+    <string name="dictionary_source_note">FreeDictionary ist nur für Englisch nützlich, Wiktionary liefert dagegen Daten für mehrere Sprachen.</string>
+    <string name="license">Lizenz</string>
+    <string name="see_source">Quelle ansehen</string>
+    <string name="advanced">Erweitert</string>
+    <string name="tts_error">Die Sprachausgabe konnte nicht wiedergegeben werden, TTS-Fehler!</string>
+    <string name="see_tts_engine_info">TTS-Engine-Informationen ansehen</string>
+    <string name="test_tts" translatable="false">Test TTS</string>
+</resources>
