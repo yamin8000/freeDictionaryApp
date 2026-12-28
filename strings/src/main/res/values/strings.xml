@@ -58,7 +58,7 @@
     <string name="example">Example</string>
     <string name="definition">Definition</string>
     <string name="type">Type</string>
-    <string name="this_text_extracted_from_free_dictionary" translatable="false">This text is extracted from the Free Dictionary API</string>
+    <string name="this_text_extracted_from" translatable="false">This text is extracted from the Free Dictionary API/Wiktionary</string>
     <string name="general">General</string>
     <string name="vibrate_on_scroll">Vibrate on scroll</string>
     <string name="cancel">Cancel</string>

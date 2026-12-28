@@ -77,7 +77,7 @@ object ShareUtils {
         trim()
         appendLine(context.getString(R.string.this_text_generated_using_owl))
         appendLine(context.getString(R.string.github_source))
-        appendLine(context.getString(R.string.this_text_extracted_from_free_dictionary))
+        appendLine(context.getString(R.string.this_text_extracted_from))
         append(context.getString(R.string.free_dictionary_link))
     }
 }
