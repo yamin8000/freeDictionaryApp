@@ -19,7 +19,7 @@
  *     along with freeDictionaryApp.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package io.github.yamin8000.karlancer.feature_history.ui
+package io.github.yamin8000.owl.feature_history.ui
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier

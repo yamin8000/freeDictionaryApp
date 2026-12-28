@@ -1,7 +1,7 @@
 /*
  *     freeDictionaryApp/freeDictionaryApp.feature_history.main
- *     HistoryEvent.kt Copyrighted by Yamin Siahmargooei at 2024/8/24
- *     HistoryEvent.kt Last modified at 2024/8/24
+ *     HistoryState.kt Copyrighted by Yamin Siahmargooei at 2024/8/24
+ *     HistoryState.kt Last modified at 2024/8/24
  *     This file is part of freeDictionaryApp/freeDictionaryApp.feature_history.main.
  *     Copyright (C) 2024  Yamin Siahmargooei
  *
@@ -19,9 +19,8 @@
  *     along with freeDictionaryApp.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package io.github.yamin8000.karlancer.feature_history.ui
+package io.github.yamin8000.owl.feature_history.ui
 
-sealed interface HistoryEvent {
-    data class RemoveHistory(val history: String) : HistoryEvent
-    data object RemoveAll : HistoryEvent
-}
+data class HistoryState(
+    val history: List<String> = listOf()
+)
